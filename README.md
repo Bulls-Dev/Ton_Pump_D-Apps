@@ -40,7 +40,7 @@ Your frontline defense against scams (Honeypots, Rugpulls).
 - **Interface**: TailwindCSS (Custom Cyber Identity)
 - **Web3 Layer**: `@tonconnect/ui-react`
 - **Data Hooking**: Real-time TON blockchain indexers
-
+- **  **
 ---
 
 ## ⭐ SUPPORT_THE_PROJECT

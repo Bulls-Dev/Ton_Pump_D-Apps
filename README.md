@@ -32,7 +32,7 @@ Your frontline defense against scams (Honeypots, Rugpulls).
 - **Mint Authority Check**: Detection of unrenounced mint functions.
 - **LP Lock Verification**: Security status of liquidity pools.
 - **Wallet Concentration**: Deep scan of top holders to prevent dumps.
-
+- 
 ---
 
 ## 🛠️ TECH_STACK
